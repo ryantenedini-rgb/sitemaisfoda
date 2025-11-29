@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulario</title>
+</head>
+<body>
+        <div class="formulario">
+            <form action="#" class="form">
+                <fieldset>
+                    <label>Digite seu nome:</label>
+                    <br>
+                    <input type="text" name="nome" id="nome" required size="50">
+                    <br>
+                    <br>
+                    <label>Qual sua sexualidade:</label>
+                    <br>
+                    <input type="radio" required>Homem
+                    <br>
+                    <input type="radio" required>Mulher
+                    <br>
+                    <input type="radio" required>Homo
+                    <br>
+                    <input type="radio" required>Preto
+                    <br>
+                    <input type="radio" required>Prefiro não informar
+                    <br>
+                    <br>
+                    <label>Qual sua criança favorita</label>
+                    <br>
+                    <input type="radio" >Chinesa
+                    
+                    <input type="radio" >Down Negra
+                    
+                    <input type="radio" >Indiana
+                    
+                    <input type="radio" >Homossexual
+                    <br>
+                    <img src="fotos/chinesa.png" class="chinesa">
+                    <img src="fotos/criancadown.png" class="negra">
+                    <img src="fotos/indiana.jpg" class="indiana">
+                    <img src="fotos/criança.png" class="gay">
+                    
+                    <br>
+                    <label>Qual seu tipo de chuva favorito</label>
+                    <br>
+                    <select id="select" required>
+                        <option>Escolha</option>
+                        <option>Orográfica</option>
+                        <option>Convectiva</option>
+                        <option>Frontal</option>
+                    </select>
+                    <br>
+                    <br>
+                    <label>De detalhes do porque escolheu essa:</label>
+                    <br>
+                    <textarea class="chuva"></textarea>
+                    <br>
+                    <br>
+                    <label>Complete o Captcha</label>
+                    <br>
+                    <img src="fotos/gato.jpg" class="gato">
+                    <br>
+                    <label>Oque está escrito?</label>
+                    <br>
+                    <textarea id="captcha" required></textarea>
+                    <br>
+                    <a href="https://www.xvideos.com/">
+                        <input type="button" onclick="validarFormulario(event)" value="Enviar" id="botao">
+                    </a>
+                    
+                </fieldset>
+
+            </form>
+        </div>
+
+    <script src="jjj.js"></script>
+</body>
+</html>

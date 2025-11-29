@@ -1,0 +1,70 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    height: 600px;
+}
+
+body {
+    background: url("fotos/down2.jpg");
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: top left;
+}
+
+.formulario {
+    width: auto;
+    height: auto;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 60px;
+    background-color: white;
+    width: fit-content;
+    padding: 40px;
+    border-radius: 8px;
+    margin-left: 1350px;
+    margin-top: 60px;
+}
+
+.gato {
+    width: 285px;
+    height: 100px;
+}
+
+#captcha {
+    width: 380px;
+    font-size: 50px;
+    height: 60px;
+}
+
+.chuva {
+    width: 380px;
+    height: 60px;
+}
+
+.chinesa {
+    height: 50px;
+    width: 73px;
+}
+
+.negra {
+    height: 50px;
+    width: 95px;
+    margin-left: 5px;
+}
+
+.indiana {
+    height: 50px;
+    width: 67px;
+    margin-left: 6px;
+}
+
+.gay {
+    height: 50px;
+    width: 100px;
+    margin-left: 2px;
+}
